@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hey, I'm Jordan Shodipo!<br><br>💻 Software Engineer | Full Stack | Backend | AI<br><br>🎓 MSc Computer Science @ UCD<br>🇮🇪 Dublin, Ireland<br><br>I build practical software with Java, Python, TypeScript, React, Spring Boot, Node.js, SQL, Docker & AWS.<br><br>🚀 Always building, learning, and experimenting with new ideas.
+👋 Hey, I'm Jordan Shodipo!<br><br>💻 Software Engineer | Full Stack | Backend | AI<br><br>🎓 MSc Computer Science @ UCD<br>🇮🇪 Dublin, Ireland<br><br>📚 BSc Computer Science & Software Engineering @ Maynooth University<br>🇮🇪 Kildare, Ireland<br><br>I build practical software with Java, Python, TypeScript, React, Spring Boot, Node.js, SQL, Docker & AWS.<br><br>🚀 Always building, learning, and experimenting with new ideas.
 
 
 ## 🌐 Socials:
